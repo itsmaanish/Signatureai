@@ -1,0 +1,74 @@
+.DS_Store
+node_modules
+/build
+/.svelte-kit
+/package
+# .env
+#.env.*
+!.env.example
+!.env.template
+vite.config.js.timestamp-*
+vite.config.ts.timestamp-*
+SECRET_CONFIG
+.idea
+.npm_cache/
+
+
+# ---- React frontend ----
+/signature-verification-ui/node_modules
+/signature-verification-ui/build
+signature-verification-ui/.env.local
+signature-verification-ui/.env.development.local
+signature-verification-ui/.env.test.local
+signature-verification-ui/.env.production.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ---- Python backend ----
+/signature-verification-api/__pycache__/
+/signature-verification-api/*.pyc
+/signature-verification-api/*.pyo
+/signature-verification-api/*.pyd
+/signature-verification-api/.Python
+/signature-verification-api/env/
+/signature-verification-api/venv/
+/signature-verification-api/.venv/
+/signature-verification-api/ENV/
+/signature-verification-api/env.bak/
+/signature-verification-api/venv.bak/
+
+# Virtual environment (common names)
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Distribution / packaging
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Testing
+.coverage
+.tox/
+.nox/
+.pytest_cache/
+htmlcov/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# VSCode / IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# General logs
+*.log
